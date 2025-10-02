@@ -1,0 +1,37 @@
+name: news_c15
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5
+  dio: ^5.8.0+1
+  cached_network_image: ^3.3.0
+  pretty_dio_logger: ^1.4.0
+  connectivity_plus: ^6.1.5
+  hive_flutter: ^1.1.0
+  get_it: ^8.2.0
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+     - assets/images/
